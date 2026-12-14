@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b00,100:00ff41&height=230&section=header&text=amano8000&fontSize=60&fontColor=00ff41&animation=twinkling&fontAlignY=36&desc=Cybersecurity%20%7C%20Ethical%20Hacking%20%7C%20Defense&descAlignY=58&descSize=18&descColor=c9d1d9" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a2540,100:00b4d8&height=230&section=header&text=amano8000&fontSize=60&fontColor=00d4ff&animation=twinkling&fontAlignY=36&desc=SOC%20Analyst%20%7C%20Threat%20Detection%20%7C%20Incident%20Response&descAlignY=58&descSize=18&descColor=c9d1d9" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=00FF41&background=00000000&center=true&vCenter=true&repeat=true&width=720&height=40&lines=%24+whoami;Cybersecurity+Enthusiast;Penetration+Testing+%7C+Network+Security;CTF+Player+%7C+Always+Learning;Hack+the+planet.+Ethically+%F0%9F%94%90" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=00D4FF&background=00000000&center=true&vCenter=true&repeat=true&width=760&height=40&lines=%24+whoami;SOC+Analyst;Threat+Detection+%7C+Log+Analysis+%7C+Incident+Response;Triaging+alerts%2C+hunting+threats;Defending+the+network+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -12,9 +12,9 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=amano8000&label=Profile%20Views&color=00ff41&style=flat-square&labelColor=0D1117)
-![Followers](https://img.shields.io/github/followers/amano8000?label=Followers&style=flat-square&logo=github&color=00ff41&labelColor=0D1117)
-![Stars](https://img.shields.io/github/stars/amano8000?label=Stars&style=flat-square&logo=github&color=00ff41&labelColor=0D1117)
+![Profile Views](https://komarev.com/ghpvc/?username=amano8000&label=Profile%20Views&color=00b4d8&style=flat-square&labelColor=0D1117)
+![Followers](https://img.shields.io/github/followers/amano8000?label=Followers&style=flat-square&logo=github&color=00b4d8&labelColor=0D1117)
+![Stars](https://img.shields.io/github/stars/amano8000?label=Stars&style=flat-square&logo=github&color=00b4d8&labelColor=0D1117)
 
 </div>
 
@@ -23,53 +23,56 @@
 ### 💻 `cat about.txt`
 
 ```bash
-┌──(amano8000㉿kali)-[~]
+┌──(amano8000㉿soc)-[~]
 └─$ whoami
-cybersecurity enthusiast | ethical hacker in the making
+soc analyst | blue team | detect. respond. protect.
 
-┌──(amano8000㉿kali)-[~]
-└─$ cat focus.txt
-🔍 Penetration testing & vulnerability assessment
-🌐 Network security & traffic analysis
-🛡️  Blue team basics: logging, detection, incident response
-🏴 CTFs and hands-on labs
-🐍 Writing small security tools in Python & Bash
+┌──(amano8000㉿soc)-[~]
+└─$ cat daily_tasks.txt
+🚨 Alert triage and investigation
+📜 Log analysis (Windows, Linux, network)
+🔍 SIEM monitoring and detection
+🧠 Mapping activity to MITRE ATT&CK
+📧 Phishing email analysis
+🛠️  Incident response and escalation
+📝 Documenting incidents and writing reports
 
-┌──(amano8000㉿kali)-[~]
+┌──(amano8000㉿soc)-[~]
 └─$ echo $STATUS
-Learning something new every day. Open to collaborating on security projects.
+Building my blue team skills every day. Open to learning and collaborating.
 ```
 
 ---
 
-### 🧰 Arsenal
+### 🧰 Tools & Tech
 
 <div align="center">
 
-**Offensive**
+**SIEM and Monitoring**
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-
-**Network and Defensive**
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Elastic](https://img.shields.io/badge/Elastic-005571?style=for-the-badge&logo=elastic&logoColor=white)
+![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![QRadar](https://img.shields.io/badge/IBM_QRadar-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
+
+**Endpoint, Network and Threat Intel**
+
+![CrowdStrike](https://img.shields.io/badge/CrowdStrike-E01F3D?style=for-the-badge&logo=crowdstrike&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-C8102E?style=for-the-badge&logoColor=white)
+
+**Systems and Scripting**
+
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**Scripting**
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
-*Edit these badges to match the tools you actually use. Format: `https://img.shields.io/badge/NAME-HEXCOLOR?style=for-the-badge&logo=SIMPLE-ICONS-SLUG`*
+*Keep only the tools you actually use. Format: `https://img.shields.io/badge/NAME-HEXCOLOR?style=for-the-badge&logo=SIMPLE-ICONS-SLUG`*
 
 ---
 
@@ -77,21 +80,24 @@ Learning something new every day. Open to collaborating on security projects.
 
 | Domain | What I work on |
 |---|---|
-| 🔴 Offensive Security | Recon, enumeration, web app testing, exploitation basics |
-| 🔵 Defensive Security | Log analysis, detection, hardening, incident response |
-| 🌐 Networking | TCP/IP, packet analysis, firewalls, common protocols |
-| 🐧 Systems | Linux administration, privilege escalation concepts |
-| 🐍 Automation | Python and Bash scripts for recon and analysis |
+| 🚨 Monitoring & Detection | SIEM alerts, triage, false positive tuning |
+| 🛠️ Incident Response | Containment, investigation, escalation, reporting |
+| 📜 Log Analysis | Windows event logs, Linux logs, firewall and proxy logs |
+| 🧠 Threat Intelligence | IOCs, MITRE ATT&CK, reputation lookups |
+| 📧 Email Security | Phishing analysis, header review, URL and attachment checks |
+| 🌐 Networking | TCP/IP, DNS, common protocols, packet analysis |
+| 🐍 Automation | Python and PowerShell scripts to speed up repetitive analysis |
 
 ---
 
-### 🏴 Labs & CTFs
+### 🔵 Blue Team Labs
 
 <div align="center">
 
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/your-handle)
-[![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/your-id)
-[![PicoCTF](https://img.shields.io/badge/PicoCTF-0A0A0A?style=for-the-badge&logoColor=white)](https://picoctf.org)
+[![LetsDefend](https://img.shields.io/badge/LetsDefend-0A66C2?style=for-the-badge&logoColor=white)](https://app.letsdefend.io)
+[![Blue Team Labs Online](https://img.shields.io/badge/Blue_Team_Labs_Online-1F6FEB?style=for-the-badge&logoColor=white)](https://blueteamlabs.online)
+[![CyberDefenders](https://img.shields.io/badge/CyberDefenders-00B4D8?style=for-the-badge&logoColor=white)](https://cyberdefenders.org)
 
 </div>
 
@@ -101,13 +107,14 @@ Learning something new every day. Open to collaborating on security projects.
 
 *Tick off what you've done by changing `[ ]` to `[x]`.*
 
-- [ ] Networking fundamentals
-- [ ] Linux and command line
-- [ ] Web application security (OWASP Top 10)
-- [ ] Network and host enumeration
-- [ ] Privilege escalation
-- [ ] Log analysis and SIEM basics
-- [ ] Certification of your choice (Security+, CEH, eJPT, OSCP...)
+- [ ] Networking fundamentals (TCP/IP, DNS, HTTP)
+- [ ] Windows and Linux logging
+- [ ] SIEM searching and building detections
+- [ ] MITRE ATT&CK framework
+- [ ] Incident response lifecycle
+- [ ] Phishing and malware triage
+- [ ] Threat hunting basics
+- [ ] Certification of your choice (Security+, CySA+, BTL1, SC-200, Splunk Core...)
 
 ---
 
@@ -115,16 +122,16 @@ Learning something new every day. Open to collaborating on security projects.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=amano8000&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amano8000&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" alt="top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=amano8000&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=C9D1D9" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amano8000&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9" alt="top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=amano8000&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=amano8000&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="streak" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=amano8000&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=00FF41&hide_border=true" alt="activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=amano8000&bg_color=0D1117&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&area_color=00D4FF&hide_border=true" alt="activity graph" />
 
 </div>
 
@@ -154,8 +161,8 @@ Learning something new every day. Open to collaborating on security projects.
 
 <br/>
 
-<sub>⚠️ Everything here is for educational purposes and authorized testing only.</sub>
+<sub>🛡️ Blue team. Detect. Respond. Protect.</sub>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b00,100:00ff41&height=100&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a2540,100:00b4d8&height=100&section=footer" width="100%" alt="footer" />
